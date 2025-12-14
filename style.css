@@ -1,0 +1,473 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    
+
+}
+
+.header {
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 0px 20px #ccc;
+    position: sticky;
+    left: 0px;
+    top: 0px;
+    background-color: white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+
+
+}
+
+.header .left {
+    width: 50%;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+.mynlogo {
+    width: 15%;
+}
+
+.mynlogo img {
+    width: 50px;
+    height: 60px;
+    margin: 15px;
+}
+
+.menu {
+    width: 85%;
+    display: flex;
+    display: relative;
+    /* justify-content: center; */
+    /* align-items: center; */
+
+}
+
+.menu>ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+
+.menu ul li sup {
+    color: red;
+}
+
+/* right-side-row */
+.header .right {
+    width: 45%;
+    display: flex;
+
+    align-items: center;
+
+
+
+}
+
+/* navigation */
+.header .right .navigation {
+    width: 70%;
+    height: 40%;
+    display: flex;
+
+    align-items: center;
+    background-color: #F5F5F6;
+
+}
+
+/* search-icon */
+.header .right .navigation .searc_icon {
+    color: black;
+    background-color: #F5F5F6;
+    width: 5%;
+    height: ;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.header .right .navigation .search_bar {
+    width: 90%;
+
+
+}
+
+.header .right .navigation .search_bar input {
+    width: 90%;
+
+    border: none;
+    background-color: #F5F5F6;
+    /* border: 1px solid black; */
+
+}
+
+.header .right .last{
+    width: 20%;
+    padding: 3%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.header .right .last .profile{
+    padding: 2px;
+    font-size: 14px;
+    font-weight: normal;
+    
+}
+.header .right .last .whislist{
+    padding: 2px;
+    font-size: 14px;
+    font-weight: normal;
+}
+.header .right .last .shoppingBag{
+    padding: 2px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.discount_banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5%;
+}
+
+.discount_banner img {
+    width: 95%;
+
+}
+
+.main_banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 2% auto;
+
+}
+
+.main_banner .first {
+    width: 50%;
+
+}
+
+.main_banner .first img {
+    width: 100%;
+
+
+}
+
+.main_banner .second {
+    width: 50%;
+
+}
+
+.main_banner .second img {
+    width: 100%;
+
+}
+
+.coupon {
+    width: 100%;
+}
+
+.coupon img {
+    width: 100%;
+}
+
+.couponcode {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.couponcode .first {
+    width: 50%;
+}
+
+.couponcode .second {
+    width: 50%;
+}
+
+.couponcode .first img {
+    width: 100%;
+}
+
+.couponcode .second img {
+    width: 100%;
+}
+
+.crazy_deals {
+    width: 100%;
+}
+
+.crazy_deals img {
+    width: 100%;
+}
+
+.crazyslider {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.crazyslider .opt {
+    width: 20%;
+
+}
+
+.crazyslider .opt img {
+    width: 100%;
+}
+
+.category {
+    width: 100%;
+
+}
+
+.category img {
+    width: 100%;
+}
+
+.shopcategory {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.shopcategory .option {
+    width: 16%;
+    pa
+}
+
+.shopcategory .option img {
+    width: 100%;
+}
+
+.shopcategory .option1 img {
+    width: 100%;
+
+}
+
+.offers {
+    width: 100%;
+}
+
+.offers img {
+    width: 100%;
+}
+
+.lastpart {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.lastpart .online_shopping {
+    width: 20%;
+    text-align: center;
+    text-decoration: none;
+    color: #ccc;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+.lastpart .online_shopping h3 {
+    color: black;
+}
+
+.lastpart .customer_policies {
+    width: 20%;
+    width: 20%;
+    text-align: center;
+    text-decoration: none;
+    color: #ccc;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+
+
+}
+
+.lastpart .customer_policies h3{
+    color: black;
+}
+
+.lastpart .myntraPhone {
+    width: 25%;
+    font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+
+}
+.lastpart .myntraPhone .icons .icon1 img{
+    width: 100px;
+    height: 50px;
+}
+.lastpart .myntraPhone .icons img{
+    width: 100px;
+    height: 50px;
+}
+.lastpart .myntraPhone .keepintch img{
+    width: 30px;
+    height: 30px;
+}
+
+.lastpart .guarantee {
+    width: 35%;
+
+}
+.lastpart .guarantee .original{
+    display: flex;
+    align-items: center;
+}
+.lastpart .guarantee .original img{
+    width: 50px;
+    height: 50px;
+    
+
+}
+.lastpart .guarantee .warranty{
+    display: flex;
+    align-items: center;
+}
+.lastpart .guarantee .warranty img{
+    width: 50px;
+    height: 50px;
+
+    
+}
+body{
+    position: relative;
+}
+.bell_icon{
+    width: 50px;
+    height: 50px;
+    background-color: lightseagreen;
+    border-radius: 50%;
+    position: fixed;
+    right: 0%;
+    top: 70%;
+    font-size: 35px;
+    padding-top: 2px;
+    transform:rotate(0deg) ;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.bell_icon:hover{
+    transform: rotate(360deg);
+}
+
+
+
+.outfit{
+    width: 200px;
+    height: 500px;
+    /* border-bottom: 1px solid grey; */
+    
+}
+.outfit ul li:last-child{
+    border-bottom: 1px solid rgb(243, 241, 241) ;
+}
+.outfit h2{
+    color: lightcoral;
+}
+.menu>ul>li{
+    cursor: pointer;
+}
+.menu>ul>li .submenu{
+    width: 800px;
+    height: 400px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    display: flex;
+    position: absolute;
+    background-color: white;
+    left: 10%;
+    top: 55px;
+    font-weight: normal;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s;
+}
+.menu>ul>li:hover .submenu{
+    opacity: 1;
+    visibility: visible;
+
+}
+.menu>ul li .submenu ul li:hover{
+    font-size: 18px;
+    font-weight: bold;
+}
+.menu>ul li .submenu ul li:nth-child(1):hover{
+    font-size: 16px;
+    font-weight: normal;
+}
+.std_img{
+    width: 550px;
+    height: 400px;
+    padding: 20px;
+    position: absolute;
+    left: -165px;
+    top: 40px;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.8s;
+    background-color: white;
+}
+.menu>ul>li{
+    position: relative;
+}
+.std_img img{
+    width: 500px;
+    height: 300px;
+   margin-top: 100px ;
+   margin-right: 23px;
+    
+}
+.menu>ul>li:hover .std_img{
+    opacity: 1;
+    visibility: visible;
+}
+.discount_coupon{
+    width: 200px;
+    height: 30px;
+    background-color: #414141;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #F5F5F6;
+    position: fixed;
+    right: -80px;
+    top:300px;
+    transform: rotate(-90deg);
+    /* font-size: 18px;
+    font-weight: bold; */
+    
+    padding: 10px;
+}
+.studiposter{
+    width: 100px;
+    height: 30px;
+}
